@@ -64,11 +64,11 @@ Software engineer building autonomous systems for quantitative research, data vi
 ### Recent writing
 
 <!-- posts:start -->
+- [I removed a feature from search and seven agents' tests stayed green](https://romaincoupey.com/posts/seven-agents-tests-stayed-green/) · 1 Dec 2026
 - [A fresh model found eight problems in a 72-line plan](https://romaincoupey.com/posts/fresh-model-eight-problems-in-a-plan/) · 22 Nov 2026
 - [Nothing on this page is JavaScript](https://romaincoupey.com/posts/nothing-on-this-page-is-javascript/) · 13 Nov 2026
 - [You can still select the text](https://romaincoupey.com/posts/you-can-still-select-the-text/) · 5 Nov 2026
 - [The rendering pipeline, drawn by itself](https://romaincoupey.com/posts/notes-from-a-web-gl-and-css-experiment/) · 17 Jul 2026
-- [Nothing on this page is a video](https://romaincoupey.com/posts/nothing-on-this-page-is-a-video/) · 14 Jul 2026
 <!-- posts:end -->
 
 [All posts](https://romaincoupey.com/posts/)
@@ -78,4 +78,4 @@ Software engineer building autonomous systems for quantitative research, data vi
   <img alt="A snake eating my contribution graph" src="https://raw.githubusercontent.com/Ngopimas/Ngopimas/master/images/snake.svg">
 </picture>
 
-<sub>Last updated: 1 Dec 2026.</sub>
+<sub>Last updated: 3 Dec 2026.</sub>
